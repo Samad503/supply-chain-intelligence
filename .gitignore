@@ -1,0 +1,14 @@
+.venv/
+.env
+.vscode/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/raw/
+data/processed/
+models/
+mlflow_local/
+mlruns/
+mlartifacts/
+*.db
+reports/phase10/
